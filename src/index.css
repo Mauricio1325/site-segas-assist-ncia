@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-brand-900: #0F172A;
+  --color-brand-800: #1E293B;
+  --color-brand-600: #2563EB;
+  --color-brand-500: #3B82F6;
+  --color-brand-400: #60A5FA;
+  --color-brand-50:  #EFF6FF;
+
+  --color-accent-DEFAULT: #16A34A; /* Green 600 */
+  --color-accent-hover: #22C55E; /* Green 500 */
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0F172A;
+}
+
+body {
+  @apply text-slate-200 bg-slate-900;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply tracking-tight text-white;
+}
+
+@utility serif-title {
+  @apply font-display italic font-black;
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  @apply rounded-3xl p-6 md:p-8;
+}
+
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  @apply rounded-2xl p-6;
+}
+
+@utility accent-glow {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+@utility text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-200;
+}
+
+@utility section-padding {
+  @apply py-20 md:py-32;
+}
+
+@utility container-custom {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
